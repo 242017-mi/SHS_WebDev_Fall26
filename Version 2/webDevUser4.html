@@ -6,6 +6,9 @@
     -->
 
 <head>
+    <title>About Me - Snowboarding and Hobbies</title>
+<meta name="description" content="Learn about my hobbies including snowboarding basketball Minecraft and business.">
+<meta name="keywords" content="snowboarding, basketball, Minecraft, gaming, business">
 
     <title>User ## Version 2.0 </title>
 
@@ -24,7 +27,7 @@
     text-align: center;
 }
 
-    </style> div#face {
+    </style> <div>face {
     width: 40vw;
     height: 40vw;
     max-width: 400px;
@@ -71,16 +74,50 @@ div#face, div#face * {
     border: 1vw solid transparent;
     top: 50%;
     border-bottom-color: black;
+} 
+.hidden {
+    display: none;
 }
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,
+a.skip-main:active {
+    color: white;
+    background-color: black;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+
+</style>
 </head>
 
-<body><section>
+<body>
+     <a class="skip-main" tabindex="0" href="#main">Skip to main content</a><section>
     <h2>About Snowboarding</h2>
     <p>I like snowboarding because it is fun.
     I enjoy going with my friends and learning
     new tricks.</p>
 </section>
-    <main class="wideMargin">
+    <main id="main" class="wideMargin" tabindex="-1"></main>
 
         <!-- Your 1st Heading-->
         <h1>About Me</h1>
@@ -93,12 +130,12 @@ div#face, div#face * {
             <h2>Heading Examples</h2>
 
             <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
-<h1>About Me</h1>
-<h2>Snowboarding</h2>
-<h3>Basketball</h3>
-<h4>Marco and Alden</h4>
-<h5>Minecraft and R6</h5>
-<h6>Business</h6>
+<h1 tabindex="0">About Me</h1>
+<h2 tabindex="0">Snowboarding</h2>
+<h3 tabindex="0">Basketball</h3>
+<h4 tabindex="0">Marco and Alden</h4>
+<h5 tabindex="0">Minecraft and R6</h5>
+<h6 tabindex="0">Business</h6>
 
             <!-- Put your Headings ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
 
