@@ -106,11 +106,40 @@
                 <td>
                     <!-- New button 1 here-->
                 </td>
+                    <button class="button button3">Hover button</button>
+                    <style>
+                .button3:hover {
+                opacity: 0.4;
+                transition: opacity 0.4s ease;
+                }
+                </style>
+
+                </td>
                 <td>
                     <!-- New button 2 here-->
                 </td>
+                <style>
+                .check1:checked {
+                opacity: 0.4;
+                }
+                </style>
+                <input type="checkbox" class="check1"> Click me
+                <!--New button-->
                 <td>
-                    <!-- New button 3 here-->
+                <style>
+                .my-link {
+                    color: #0056b3; /* Bright blue before clicking */
+                    text-decoration: none;
+                    font-size: 20px;
+                }
+
+                .my-link:visited {
+                    color: #b0c4de; /* Faded light blue-gray after visiting */
+                }
+                </style>
+
+                <a href="https://www.youtube.com/" class="my-link">:visited example</a>
+
                 </td>
             </tr>
         </table>
