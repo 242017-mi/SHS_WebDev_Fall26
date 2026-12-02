@@ -113,7 +113,7 @@ footer {
     margin-top: 40px;
 }
 
-/* Mobile Responsive Design */
+
 @media (max-width: 768px) {
     nav {
         flex-direction: column;
