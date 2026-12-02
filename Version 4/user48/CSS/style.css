@@ -11,11 +11,11 @@
 	cursor: pointer;
 }
 
-.button1 {
+.button-smallRadius {
 	border-radius: 8px;
 }
 
-.button2 {
+.button-largeRadius {
 	border-radius: 30%;
 }
 
@@ -28,14 +28,38 @@
 }
 
 .buttonstrange {
-	background-color: #e5ff00;
-	border-radius: 100%;
+	background-color:#44c767;
+	border-radius:42px;
+	border:12px solid #18ab29;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:28px;
+	padding:32px 0px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #2f6627;
 }
 
 .buttonstrange2 {
 	background-color: #ff00dd;
 	border-radius: 10%;
 	padding: 50px;
+}
+
+.glowbutton {
+	box-shadow: 0px 0px 50px 20px #c21b1b;
+	background-color:#c74545;
+	border-radius:20px;
+	border:7px solid #ab1919;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	padding:20px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #b82828;
 }
 
 td{
