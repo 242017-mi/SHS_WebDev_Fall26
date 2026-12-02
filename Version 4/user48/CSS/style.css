@@ -87,3 +87,12 @@ h1, h2, h3, h4, h5, h6{
 .title-small {
   font-size: .5rem;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(59, 130, 246, 0.2), rgba(45, 212, 191, 0.2));
+  background-attachment: fixed;
+  color: #0f172a;
+}
