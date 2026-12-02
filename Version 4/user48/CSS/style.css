@@ -19,8 +19,23 @@
 	border-radius: 30%;
 }
 
+.blue {
+	background-color: #1900ff;
+}
+
 .red {
 	background-color: #ff0000;
+}
+
+.buttonstrange {
+	background-color: #e5ff00;
+	border-radius: 100%;
+}
+
+.buttonstrange2 {
+	background-color: #ff00dd;
+	border-radius: 10%;
+	padding: 50px;
 }
 
 td{
