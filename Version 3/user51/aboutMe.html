@@ -33,8 +33,53 @@
             padding: 0;
         }
 
+        body {
+            margin: 0;
+            background: #f3f2f8;
+            color: #27233c;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
         .wideMargin {
-            margin: 15px;
+            width: 92%;
+            max-width: 860px;
+            margin: 32px auto;
+        }
+
+        .profile {
+            padding: 24px 6%;
+            border-left: 6px solid #aa9de4;
+            background: #30294c;
+            color: white;
+        }
+
+        .profile h1 {
+            margin: 0;
+        }
+
+        .profile p {
+            margin: 4px 0 0;
+        }
+
+        .box-model {
+            margin-top: 24px;
+            padding: 24px 5%;
+            background: white;
+            border: 1px solid #d6d2e3;
+            border-radius: 12px;
+        }
+
+        .box-model h2 {
+            margin: 0 0 8px;
+            font-size: 1.5rem;
+        }
+
+        .box-model h3,
+        .box-model strong {
+            max-width: 100%;
+            box-sizing: border-box;
+            overflow-wrap: anywhere;
         }
 
         .box-model h3 {
@@ -97,12 +142,16 @@
 
     <main class="wideMargin">
 
-        <h1 class="text-left my-3">About Me</h1><!-- Edit this line for the title of your page -->
+        <header class="profile">
+            <h1>About Me</h1>
+            <p>I'm Lucas Tippie. I go to Shakopee High School and I'm into cars and web design.</p>
+        </header>
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
 
         <section class="box-model">
-            <h3>CSS Box Model Demonstration</h3>
+            <h2>CSS Box Model Demonstration</h2>
+            <h3>Headings Are Block Elements</h3>
             <p>
                 Paragraphs are blocks too. <em>However</em>, &lt;em&gt; and
                 &lt;strong&gt; are <strong>inline</strong> elements.
@@ -112,7 +161,8 @@
 
             <p>
                 Block elements define the flow of the HTML document, while inline
-                elements flow within a line of text.
+                elements flow within a line of text. The lavender area shows the padding around this text.
+                The white gap above this paragraph shows the margins and the 1px spacer.
             </p>
         </section>
 
