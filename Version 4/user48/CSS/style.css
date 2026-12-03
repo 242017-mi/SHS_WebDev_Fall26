@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -88,7 +90,40 @@ h1, h2, h3, h4, h5, h6{
   font-size: .5rem;
 }
 
-* {
+#knowledge > * {
+  border: 3px red solid;
+}
+
+
+td:hover {
+  background-color: black;
+}
+
+div li::marker{
+  color: red;
+}
+
+div li::marker{
+  content:"😜 ";
+}
+
+#footerTable i {
+  cursor: pointer;
+}
+
+#footerTable i:hover {
+  opacity: 0.4; /* Instant fade on hover */
+}
+
+.navbar:hover {
+  background-color: rgb(0, 120, 0) !important;
+}
+
+.btn-primary:active {
+  background-color: rgb(255, 0, 0) !important;
+}
+
+{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
