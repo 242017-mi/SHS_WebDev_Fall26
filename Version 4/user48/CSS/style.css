@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -96,13 +98,8 @@ p + * {
   background-color: #FFFF00;
 }
 
-{
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(59, 130, 246, 0.2), rgba(45, 212, 191, 0.2));
-  background-attachment: fixed;
-  color: #0f172a;
+td:hover {
+  background-color: black;
 }
 
 div li::marker{
@@ -111,4 +108,21 @@ div li::marker{
 
 div li::marker{
   content:"😜 ";
+}
+
+#footerTable i {
+  cursor: pointer;
+}
+
+#footerTable i:hover {
+  opacity: 0.4; /* Instant fade on hover */
+}
+
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(59, 130, 246, 0.2), rgba(45, 212, 191, 0.2));
+  background-attachment: fixed;
+  color: #0f172a;
 }
