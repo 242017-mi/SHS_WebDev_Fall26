@@ -104,3 +104,11 @@ p + * {
   background-attachment: fixed;
   color: #0f172a;
 }
+
+div li::marker{
+  color: red;
+}
+
+div li::marker{
+  content:"😜 ";
+}
