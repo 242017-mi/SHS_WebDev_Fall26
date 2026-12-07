@@ -1,3 +1,9 @@
+/* Universal Selector */
+* {
+	font-family: 'Trebuchet MS', sans-serif;
+}
+
+/* Base Button & Sub-Classes */
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -11,11 +17,11 @@
 	cursor: pointer;
 }
 
-.button1 {
+.button-smallRadius {
 	border-radius: 8px;
 }
 
-.button2 {
+.button-largeRadius {
 	border-radius: 30%;
 }
 
@@ -23,15 +29,72 @@
 	background-color: #ff0000;
 }
 
-td{
-	padding:20px;
+/* 3 New Custom Button Classes */
+.button-shadow {
+	background-color: #2196F3;
+	border-radius: 12px;
+	box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.25);
+	font-weight: bold;
 }
 
-table{
+.button-outline {
+	background-color: white;
+	color: #333333;
+	border: 3px solid #4CAF50;
+	border-radius: 6px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+}
+
+.button-gradient {
+	background: linear-gradient(45deg, #6a11cb, #2575fc);
+	border-radius: 50px;
+	font-style: italic;
+}
+
+/* Title Class & Sub-Classes */
+.title {
+	color: red;
+	font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+	font-size: 2rem;
+}
+
+.title-small {
+	font-size: .5rem;
+}
+
+/* ID Selectors */
+#morecontent {
+	background-color: yellow;
+}
+
+#hireButtons {
+	background-color: #f4f6f9;
+	border: 2px solid #cccccc;
+	border-radius: 15px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#footerTable {
+	background-color: #212529;
+	color: white;
+	border-radius: 10px;
+	margin-top: 10px;
+}
+
+/* Element Selectors */
+td {
+	padding: 20px;
+}
+
+table {
 	margin-left: auto;
 	margin-right: auto;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+h1, h2, h3, h4, h5, h6 {
+	text-align: center;
 }
