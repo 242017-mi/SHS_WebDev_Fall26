@@ -1,100 +1,40 @@
-/* Universal Selector */
-* {
-	font-family: 'Trebuchet MS', sans-serif;
+@import url(rainbow.css);
+
+/* Child Selector: immediate children of #knowledge */
+#knowledge > * {
+  border: 3px red solid;
 }
 
-/* Base Button & Sub-Classes */
-.button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+/* Adjacent Sibling Selector: element immediately following <p> */
+p + * {
+  background-color: #FFFF00;
 }
 
-.button-smallRadius {
-	border-radius: 8px;
+/* Marker Pseudo-element: outer list titles only */
+#knowledge > li::marker {
+  color: red;
+  content: "😜 ";
 }
 
-.button-largeRadius {
-	border-radius: 30%;
+/* Hover Pseudo-class: ONLY rainbow table cells turn black */
+#rainbow td:hover {
+  background-color: black !important;
 }
 
-.red {
-	background-color: #ff0000;
+/* Extra Pseudo-class 1: :hover on footer icons */
+footer i:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
 }
 
-/* 3 New Custom Button Classes */
-.button-shadow {
-	background-color: #2196F3;
-	border-radius: 12px;
-	box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.25);
-	font-weight: bold;
+/* Extra Pseudo-class 2: :active on Login button */
+.btn-primary:active {
+  background-color: #198754 !important;
+  border-color: #198754 !important;
 }
 
-.button-outline {
-	background-color: white;
-	color: #333333;
-	border: 3px solid #4CAF50;
-	border-radius: 6px;
-	text-transform: uppercase;
-	letter-spacing: 1px;
-}
-
-.button-gradient {
-	background: linear-gradient(45deg, #6a11cb, #2575fc);
-	border-radius: 50px;
-	font-style: italic;
-}
-
-/* Title Class & Sub-Classes */
-.title {
-	color: red;
-	font-family: 'Trebuchet MS', sans-serif;
-}
-
-.title-large {
-	font-size: 2rem;
-}
-
-.title-small {
-	font-size: .5rem;
-}
-
-/* ID Selectors */
-#morecontent {
-	background-color: yellow;
-}
-
-#hireButtons {
-	background-color: #f4f6f9;
-	border: 2px solid #cccccc;
-	border-radius: 15px;
-	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-#footerTable {
-	background-color: #212529;
-	color: white;
-	border-radius: 10px;
-	margin-top: 10px;
-}
-
-/* Element Selectors */
-td {
-	padding: 20px;
-}
-
-table {
-	margin-left: auto;
-	margin-right: auto;
-}
-
-h1, h2, h3, h4, h5, h6 {
-	text-align: center;
+/* Extra Pseudo-class 3: :focus on main heading */
+h1.title:focus {
+  outline: 3px dashed orange;
+  background-color: #f8f9fa;
 }
