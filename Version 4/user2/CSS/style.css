@@ -1,3 +1,4 @@
+@import url(rainbow.css);
 /* Basic Button Styling */
 .button {
 	background-color: #4CAF50;
@@ -115,4 +116,26 @@ footer {
 * {
 	font-family: Arial, sans-serif;
 	box-sizing: border-box;
+}#knowledge > * {
+    border: 3px red solid;
+}
+p + * {
+    background-color: #FFFF00;
+}
+#knowledge > ul > li::marker {
+    color: red;
+}
+#rainbow td:hover {
+    background-color: black;
+}
+a:hover {
+    color: red;
+}
+
+a:focus {
+    color: blue;
+}
+
+li:first-child {
+    font-weight: bold;
 }
