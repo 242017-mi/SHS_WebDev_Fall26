@@ -1,4 +1,6 @@
 
+@import url("rainbow.css");
+
 /* Basic button */
 .button {
     background-color: #4CAF50;
@@ -13,7 +15,6 @@
     cursor: pointer;
 }
 
-/* Original button classes */
 .button1 {
     border-radius: 8px;
 }
@@ -26,7 +27,6 @@
     background-color: #ff0000;
 }
 
-/* Three new button classes */
 .button3 {
     background-color: #2196F3;
     border-radius: 15px;
@@ -47,7 +47,6 @@
     letter-spacing: 2px;
 }
 
-/* Title classes and subclasses */
 .title {
     color: red;
     font-family: 'Trebuchet MS', sans-serif;
@@ -61,7 +60,6 @@
     font-size: .5rem;
 }
 
-/* ID selectors */
 #morecontent {
     background-color: yellow;
 }
@@ -78,7 +76,6 @@
     padding: 20px;
 }
 
-/* Original table styling */
 td {
     padding: 20px;
 }
@@ -88,16 +85,15 @@ table {
     margin-right: auto;
 }
 
-/* Heading styling */
 h1, h2, h3, h4, h5, h6 {
     text-align: center;
 }
 
-/* Universal selector */
 * {
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
+
 a:hover {
     color: blue;
 }
@@ -108,4 +104,42 @@ a:visited {
 
 a:active {
     color: red;
+}
+
+/* Child selector */
+#knowledge > li {
+    border: 3px solid red;
+}
+
+/* Adjacent sibling selector */
+p + div {
+    background-color: #FFFF00;
+}
+
+/* Marker pseudo-element */
+#knowledge > li::marker {
+    content: "🌈 ";
+    color: red;
+}
+
+/* Pseudo-classes */
+#knowledge > li:first-child {
+    color: blue;
+}
+
+#knowledge > li:nth-child(2) {
+    color: purple;
+}
+
+a:focus {
+    outline: 3px solid blue;
+}
+
+#knowledge > li:hover {
+    background-color: lightblue;
+}
+
+/* Rainbow table hover */
+#rainbow td:hover {
+    background-color: black;
 }
