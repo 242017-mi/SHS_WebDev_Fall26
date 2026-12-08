@@ -74,9 +74,3 @@ h1, h2, h3, h4, h5, h6{
 	background-color: aliceblue;
 	border: 5px groove mintcream;
 }
-
-*{
-    text-align: left;
-    font-family: fantasy;
-	font-style: italic;
-}
