@@ -1,3 +1,5 @@
+
+/* Table styling */
 table {
     font-family: "Marker Felt", "Comic Sans MS", fantasy;
     color: #003366;
@@ -20,18 +22,21 @@ th {
     background-color: #003366;
 }
 
+/* Page background */
 body {
-    background-image: url("../fly_by_nightAlbumCover.jpg");
+    background-image: url("../new-album.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
 }
 
+/* Ordered list */
 ol {
     list-style-type: upper-roman;
     color: #003366;
 }
 
+/* Unordered list */
 ul {
     list-style-type: square;
     color: #003366;
