@@ -1,131 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name: Aidan Eagen
-        Date Completed: 11/30/2026
-    -->
+    Name: Aidan Eagen
+    Date Completed: 11/30/2026
+-->
 
 <head>
+    <title>My Lists</title>
 
-    <title>My Lists - Web Dev User ##</title>
-
-    <!-- Meta -->
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 3.0 - Lists">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- CSS -->
     <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <!-- Animate -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-
-    <!-- Custom -->
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="CSS/style.css">
 
     <!-- Favicon -->
-    <link rel="icon" href="favicon.ico">
-
-    <!-- JavaScript -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom styles -->
-    <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-    </style>
-
+    <link rel="icon" href="images/favicon.ico">
 </head>
 
 <body>
 
     <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
         <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Web Dev</a>
 
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="collapsibleNavbar">
-
-                <ul class="navbar-nav me-auto">
-
-                    <li class="nav-item">
-                        <a href="index.html" class="nav-link">Home</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="aboutMe.html" class="nav-link">About Me</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="music.html" class="nav-link">Music</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="list.html" class="nav-link active">Lists</a>
-                    </li>
-
-                    <li class="nav-item">
-                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                    </li>
-
-                </ul>
-
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
-                </form>
-
+            <div class="navbar-nav">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="music.html">Music</a>
+                <a class="nav-link active" href="list.html">Lists</a>
             </div>
         </div>
     </nav>
 
-    <main class="container-fluid mt-3">
+    <main class="container mt-4 p-4"
+        style="background-color: rgba(255,255,255,0.88); color: black; border-radius: 10px;">
 
-        <h1 class="text-left my-3">My Lists</h1>
+        <h1>My Lists</h1>
 
-        <h2>Places I Want to Visit</h2>
+        <h2>My Favorite Games</h2>
 
-        <!-- Ordered List -->
         <ol>
-            <li>New York City</li>
-            <li>California</li>
-            <li>Switzerland</li>
-            <li>Japan</li>
-            <li>Colorado</li>
+            <li>Geometry Dash</li>
+            <li>Minecraft</li>
+            <li>Pokemon</li>
+            <li>Fortnite</li>
         </ol>
 
-        <h2>My Hobbies and Interests</h2>
+        <h2>Things I Like</h2>
 
-        <!-- Unordered List -->
         <ul>
-            <li>Playing Geometry Dash</li>
-            <li>Collecting Pokémon cards</li>
-            <li>Exploring abandoned places</li>
+            <li>Listening to music</li>
+            <li>Animals</li>
+            <li>Playing video games</li>
             <li>Watching YouTube</li>
-            <li>Learning about wild animals</li>
         </ul>
 
     </main>
 
-    <!-- Footer -->
-    <footer>
-        <div>
-            Webpage made by Aidan Eagen
-        </div>
+    <footer class="text-center mt-4">
+        <p>Webpage made by Aidan Eagen</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

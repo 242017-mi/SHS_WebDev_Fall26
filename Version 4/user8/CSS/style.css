@@ -1,37 +1,39 @@
-.button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+body {
+    background-image: url("https://images.unsplash.com/photo-1511379938547-c1f69419868d");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
 }
 
-.button1 {
-	border-radius: 8px;
+table {
+    font-family: Arial, sans-serif;
+    color: #003366;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    border-collapse: collapse;
+    width: 70%;
 }
 
-.button2 {
-	border-radius: 30%;
+tr {
+    border: 1px solid white;
+    text-align: center;
+    background-color: #9FB6CD;
 }
 
-.red {
-	background-color: #ff0000;
+th {
+    text-align: center;
+    color: white;
+    background-color: #003366;
 }
 
-td{
-	padding:20px;
+ol {
+    list-style-type: upper-roman;
+    color: navy;
 }
 
-table{
-	margin-left: auto;
-	margin-right: auto;
-}
-
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+ul {
+    list-style-type: square;
+    color: darkgreen;
 }
