@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 4.0
-        Name:
-        Date Completed:
+        Name: Yusuf
+        Date Completed: 12/7/2026
     -->
 
 <head>
@@ -35,6 +35,8 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+        @import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
         footer {
             font-size: 12px;
             text-align: center;
@@ -42,6 +44,80 @@
         
         #rainbow {
             width: 100%;
+        }
+
+        #gallery {
+            font-family: "Roboto", sans-serif;
+            line-height: 1.5em;
+            text-align: center;
+        }
+
+        #gallery .container {
+            display: inline-block;
+            margin: 6%;
+            perspective: 1000px;
+            padding: 0;
+            width: 250px;
+            height: 320px;
+        }
+
+        .flipper {
+            position: relative;
+            transition: 0.8s;
+            transform-style: preserve-3d;
+            width: 250px;
+            height: 320px;
+        }
+
+        .front, .back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 250px;
+            height: 320px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            backface-visibility: hidden;
+            background-color: white;
+        }
+
+        .front {
+            z-index: 2;
+        }
+
+        .back {
+            transform: rotateY(180deg);
+        }
+
+        #gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        #gallery .container:hover .flipper {
+            transform: rotateY(180deg);
+        }
+
+        .caption, .back h2 {
+            font-family: "Roboto", sans-serif;
+            font-size: 1.7em;
+            padding: 10px 10px 0 10px;
+            margin: 0;
+            text-align: center;
+            color: darkblue;
+        }
+
+        p.caption {
+            position: absolute;
+            bottom: 1vh;
+            width: 100%;
+            color: black;
+        }
+
+        .description {
+            font-size: 0.9em;
+            padding: 0 20px 20px 20px;
+            text-align: left;
         }
     </style>
 </head>
@@ -92,17 +168,16 @@
 
         <div id="gallery">
             <p>Hover over the images to get the answer</p>
+
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://www.axiomtek.com/Download/Ptype3/en-US/ATX_Motherboard.jpg" alt="ATX_Motherboard">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/che.jpeg" alt="Che">
+                        <p class="caption">Artist 1</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Motherboard" target="_blank">
-                            <h2 class="mh-100">Motherboard</h2>
-                        </a>
-                        <p class="description">A motherboard (also called mainboard, main circuit board, or mobo) is the main printed circuit board (PCB) in general-purpose computers and other expandable systems.</p>
+                        <h2 class="mh-100">Che</h2>
+                        <p class="description">Che is an underground rapper and producer known for his energetic beats and unique vocal style.</p>
                     </div>
                 </div>
             </div>
@@ -110,14 +185,12 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://sc04.alicdn.com/kf/H2d9c1b6b8d5748efb5cc2fca2c0ae8e2U.jpg" alt="RAM Stick">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/liluziisnot6ft.jpeg" alt="Lil Uzi Vert">
+                        <p class="caption">Artist 2</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Random-access_memory" target="_blank">
-                            <h2>RAM</h2>
-                        </a>
-                        <p class="description">Random-access memory is a form of computer memory that can be read and changed in any order, typically used to store working data and machine code</p>
+                        <h2>Lil Uzi Vert</h2>
+                        <p class="description">Lil Uzi Vert is a Philadelphia-born rapper known for melodic flows and futuristic style.</p>
                     </div>
                 </div>
             </div>
@@ -125,14 +198,25 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://www.notebookcheck.net/fileadmin/Notebooks/NVIDIA/Turing/nvidia_TU117_chip.jpg" alt="NVIDIA GPU">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/osamason.jpeg" alt="OsamaSon">
+                        <p class="caption">Artist 3</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit" target="_blank">
-                            <h2 class="">GPU</h2>
-                        </a>
-                        <p class="description">A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.</p>
+                        <h2>OsamaSon</h2>
+                        <p class="description">OsamaSon is a rap artist recognized for distorted bass production and high-energy tracks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="flipper">
+                    <div class="front">
+                        <img src="images/QuandaleDingle.webp" alt="Quandale Dingle">
+                        <p class="caption">Meme</p>
+                    </div>
+                    <div class="back">
+                        <h2>Quan</h2>
+                        <p class="description">Quan (Quandale Dingle) is a viral internet meme character known for funny voiceover stories.</p>
                     </div>
                 </div>
             </div>
@@ -168,3 +252,81 @@
 </body>
 
 </html>
+CSS/gallery.css
+CSS
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+#gallery {
+    font-family: "Roboto", sans-serif;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+#gallery .container {
+    display: inline-block;
+    margin: 6%;
+    perspective: 1000px;
+    padding: 0;
+}
+
+.flipper {
+    position: relative;
+    transition: 0.8s;
+    transform-style: preserve-3d;
+}
+
+.front, .back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 320px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    backface-visibility: hidden;
+    background-color: white;
+}
+
+.front {
+    z-index: 2;
+}
+
+.back {
+    transform: rotateY(180deg);
+}
+
+#gallery img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+#gallery .container, .front, .back {
+    width: 250px;
+    height: 320px;
+}
+
+#gallery .container:hover .flipper {
+    transform: rotateY(180deg);
+}
+
+.caption, .back h2 {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.7em;
+    padding: 10px 10px 0 10px;
+    margin: 0;
+    text-align: center;
+    color: darkblue;
+}
+
+p.caption {
+    position: absolute;
+    bottom: 1vh;
+    width: 100%;
+    color: black;
+}
+
+.description {
+    font-size: 0.9em;
+    padding: 0 20px 20px 20px;
+    text-align: left;
+}
