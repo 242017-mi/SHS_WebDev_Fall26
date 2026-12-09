@@ -2,11 +2,11 @@
 <html lang="en">
 <!--Version 3.0
     Name: Aidan Eagen
-    Date Completed: 11/30/2026
+    Date Completed: 12/9/2026
 -->
 
 <head>
-    <title>My Lists</title>
+    <title>My Favorite Lists</title>
 
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -19,51 +19,120 @@
 
     <!-- Favicon -->
     <link rel="icon" href="images/favicon.ico">
+
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ADD8E6, #DDA0DD);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #191970;
+            text-align: center;
+        }
+
+        h2 {
+            color: #483D8B;
+        }
+
+        .list-box {
+            background-color: #E6E6FA;
+            border: 3px solid #483D8B;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        ol {
+            color: #003366;
+            line-height: 2;
+        }
+
+        ul {
+            color: #663399;
+            list-style-type: square;
+            line-height: 2;
+        }
+    </style>
 </head>
 
 <body>
 
     <!-- Navigation Bar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-lg navbar-dark"
+         style="background-color: #191970;">
         <div class="container-fluid">
+
             <a class="navbar-brand" href="index.html">Web Dev</a>
 
-            <div class="navbar-nav">
-                <a class="nav-link" href="index.html">Home</a>
-                <a class="nav-link" href="music.html">Music</a>
-                <a class="nav-link active" href="list.html">Lists</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="aboutMe.html">About Me</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="music.html">Music</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="list.html">Lists</a>
+                    </li>
+
+                </ul>
             </div>
         </div>
     </nav>
 
-    <main class="container mt-4 p-4"
-        style="background-color: rgba(255,255,255,0.88); color: black; border-radius: 10px;">
+    <main class="container mt-4">
 
-        <h1>My Lists</h1>
+        <h1>My Favorite Lists</h1>
 
-        <h2>My Favorite Games</h2>
+        <p class="text-center">
+            Here are some of my favorite things.
+        </p>
 
-        <ol>
-            <li>Geometry Dash</li>
-            <li>Minecraft</li>
-            <li>Pokemon</li>
-            <li>Fortnite</li>
-        </ol>
+        <div class="list-box">
 
-        <h2>Things I Like</h2>
+            <h2>My Favorite Songs</h2>
 
-        <ul>
-            <li>Listening to music</li>
-            <li>Animals</li>
-            <li>Playing video games</li>
-            <li>Watching YouTube</li>
-        </ul>
+            <ol>
+                <li>2055 - Sleepy Hallow</li>
+                <li>Godzilla - Eminem</li>
+                <li>Dark Knight - Hans Zimmer</li>
+                <li>Oh Klahoma - Jack Stauber</li>
+                <li>Freestyle - Meek Mill</li>
+            </ol>
+
+        </div>
+
+        <div class="list-box">
+
+            <h2>My Favorite Things</h2>
+
+            <ul>
+                <li>Listening to music</li>
+                <li>Playing video games</li>
+                <li>Animals</li>
+                <li>Exploring new places</li>
+                <li>Hanging out with friends</li>
+            </ul>
+
+        </div>
 
     </main>
-
-    <footer class="text-center mt-4">
-        <p>Webpage made by Aidan Eagen</p>
-    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
