@@ -32,11 +32,6 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-        
         .demo-content {
             padding: 15px;
             font-size: 18px;
@@ -53,10 +48,17 @@
             --bs-table-color-type: var(--bs-table-striped-color);
             --bs-table-bg-type: rgba(255, 0, 0, 0.3);
         }
+
+        /* Subtle hover effect for footer links and social icons */
+        footer a.footer-link:hover,
+        footer a.social-icon:hover {
+            color: #0d6efd !important;
+            transition: color 0.2s ease-in-out;
+        }
     </style>
 </head>
 
-<body>
+<body class="d-flex flex-column min-vh-100">
     <!---------------------------------- Begin the nav-bar ----------------------------------->
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
@@ -104,7 +106,7 @@
         </p>
     </header>
 
-    <main id="main">
+    <main id="main" class="flex-grow-1">
         <!---------Three Column Layouts------------------------------------>
         <div class="container mt-3">
             <!--Row with two equal columns-->
@@ -164,10 +166,10 @@
             <table class="table table-striped">
                 <thead>
                     <tr>
-                        <th>Row</th>
-                        <th>First Name</th>
-                        <th>Last Name</th>
-                        <th>Email</th>
+                        <th>0</th>
+                        <th>Vinh</th>
+                        <th>Nguyen</th>
+                        <th>301454@shakopeeschools.org</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -226,36 +228,109 @@
         </div>
 
         <!---------Form Button--------------------------------------------->
-        <div class="container mt-3 vstack" name="form-button">
+        <div class="container mt-3 mb-5 vstack" name="form-button">
             <a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
         </div>
     </main>
 
     <!---------------------------------- Begin the footer ------------------------------------->
-    <footer>
-        <span class="title">Example of a Footer Title</span>
-        <div class="container py-4" id="footerTable">
-            <ul class="list-unstyled d-flex justify-content-center">
-                <li class="mx-3">
-                    <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                </li>
-            </ul>
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+
+                <!-- Column 1: Brand & Mission -->
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-3 fw-bold text-primary">
+                        <i class="fa-solid fa-code me-2"></i>SHS WebDev
+                    </h5>
+                    <p class="small text-secondary">
+                        Exploring responsive web design, grid layouts, and modern UI components using the Bootstrap 5.3.2 framework.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Navigation -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none footer-link">Home</a></li>
+                        <li class="mb-2"><a href="#main" class="text-secondary text-decoration-none footer-link">Grid Examples</a></li>
+                        <li class="mb-2"><a href="form.html" class="text-secondary text-decoration-none footer-link">Form Page</a></li>
+                        <li class="mb-2"><a href="http://shakonet.isd720.com" target="_blank" class="text-secondary text-decoration-none footer-link">Shakonet</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Resources -->
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="https://getbootstrap.com/docs/5.3/" target="_blank" class="text-secondary text-decoration-none footer-link">Bootstrap Docs</a></li>
+                        <li class="mb-2"><a href="https://fontawesome.com/icons" target="_blank" class="text-secondary text-decoration-none footer-link">Font Awesome</a></li>
+                        <li class="mb-2"><a href="https://github.com" target="_blank" class="text-secondary text-decoration-none footer-link">GitHub</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Contact</h6>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-location-dot me-2 text-primary"></i>Shakopee, MN 55379
+                    </p>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-envelope me-2 text-primary"></i>sample@gmail.com
+                    </p>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-phone me-2 text-primary"></i>(952) 555-0199
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="my-4 border-secondary">
+
+            <!-- Bottom Row: Copyright & Clickable Social Links -->
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8 text-center text-md-start">
+                    <p class="small text-secondary mb-0">
+                        &copy; 2026 Copyright:
+                        <a href="http://shakonet.isd720.com" class="text-light text-decoration-none fw-bold">SHS WebDev</a>
+                    </p>
+                </div>
+
+                <div class="col-md-5 col-lg-4 text-center text-md-end mt-3 mt-md-0">
+                    <ul class="list-unstyled list-inline mb-0">
+                        <li class="list-inline-item mx-2">
+                            <a href="https://facebook.com" target="_blank" class="text-light social-icon" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://x.com" target="_blank" class="text-light social-icon" aria-label="X Twitter">
+                                <i class="fa-brands fa-x-twitter fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://instagram.com" target="_blank" class="text-light social-icon" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://github.com" target="_blank" class="text-light social-icon" aria-label="GitHub">
+                                <i class="fa-brands fa-github fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://tiktok.com" target="_blank" class="text-light social-icon" aria-label="TikTok">
+                                <i class="fa-brands fa-tiktok fa-lg"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </footer>
     <!---------------------------------- End the footer --------------------------------------->
-    <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
+    
+    <a class="visually-hidden-focusable" href="#main">Skip to main content</a>
 </body>
 
 </html>
