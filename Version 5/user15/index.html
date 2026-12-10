@@ -230,3 +230,172 @@
 
 </body>
 </html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Bootstrap Website</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            background: radial-gradient(circle, #142D59, #020617);
+            color: #EAF2FF;
+            min-height: 100vh;
+        }
+
+        h1, h2 {
+            color: #AABCEB;
+            text-align: center;
+            margin: 25px;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .table {
+            color: white;
+        }
+
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+            --bs-table-bg-type: rgba(70, 100, 180, 0.4);
+            --bs-table-color-type: white;
+        }
+
+        .table > tbody > tr > * {
+            background-color: rgba(10, 25, 65, 0.8);
+            color: white;
+        }
+
+        .list-group-item {
+            background-color: #142D59;
+            color: white;
+            border-color: #536B9A;
+        }
+
+        .list-group-item:hover {
+            background-color: #263F78;
+            color: white;
+        }
+
+        .custom-box {
+            background-color: rgba(20, 45, 89, 0.8);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Welcome to My Website!</h1>
+    <p class="text-center">Created by Tasneem Mohamed</p>
+
+    <h2>My Favorite Things</h2>
+
+    <div class="table-responsive">
+        <table class="table table-striped table-bordered">
+            <thead>
+                <tr>
+                    <th>Number</th>
+                    <th>Favorite</th>
+                    <th>Category</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Anime</td>
+                    <td>Entertainment</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Reading</td>
+                    <td>Hobby</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Volleyball</td>
+                    <td>Sport</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>My Links</h2>
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="custom-box">
+                <h3>Favorite Websites</h3>
+
+                <div class="list-group">
+                    <a href="index.html" class="list-group-item list-group-item-action active">
+                        <i class="fa fa-home"></i> Home
+                    </a>
+
+                    <a href="https://www.spotify.com/" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="fa fa-music"></i> Music
+                    </a>
+
+                    <a href="https://www.pinterest.com/" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="fa fa-camera"></i> Pictures
+                    </a>
+
+                    <a href="https://www.youtube.com/" target="_blank" class="list-group-item list-group-item-action">
+                        <i class="fa fa-film"></i> Videos
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="custom-box">
+                <h3>My Interests</h3>
+
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fa fa-book"></i> Reading
+                    </a>
+
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fa fa-volleyball"></i> Volleyball
+                    </a>
+
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fa fa-palette"></i> Drawing
+                    </a>
+
+                    <a href="#" class="list-group-item list-group-item-action">
+                        <i class="fa fa-star"></i> Anime
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2>Contact Me</h2>
+
+    <div class="text-center mb-5">
+        <p>Click below to visit my form page!</p>
+
+        <a href="form.html" class="btn btn-primary btn-lg">
+            <i class="fa fa-envelope"></i> Form Page
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
