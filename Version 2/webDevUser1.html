@@ -1,177 +1,302 @@
-
 <!DOCTYPE html>
 <html lang="en">
-<!--Version 2.0
-        Name: Sofia
-        Date Completed: November 30, 2026
--->
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>User Sofia Version 2.0</title>
+    <title>Sofia's Website | My Favorite Things</title>
 
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Tags and DIV's">
+    <meta name="description" content="Welcome to Sofia's website! Learn about my favorite things, hobbies, favorite artists, and interests.">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
     <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
 
-        /* Banner */
-        #banner {
-            border: 5px outset red;
-            background-color: lightblue;
-            text-align: center;
+        header, main, footer {
             padding: 15px;
         }
 
-        /* Smiley Face */
-        div#face {
-            width: 40vw;
-            height: 40vw;
-            max-width: 400px;
-            max-height: 400px;
-            margin: 0 auto;
-            position: relative;
-            background: pink;
-            margin-top: 2rem;
+        h1, h2, .center {
+            text-align: center;
         }
 
-        div#face, div#face * {
-            border-radius: 50%;
+        table {
+            border-collapse: collapse;
+            width: 100%;
         }
 
-        .eye {
-            width: 25%;
-            height: 25%;
-            background: white;
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        a.skip-main {
             position: absolute;
-            top: 20%;
+            left: -9999px;
+            top: auto;
         }
 
-        .left.eye {
-            left: 20%;
+        a.skip-main:focus {
+            left: 10px;
+            top: 10px;
+            background: black;
+            color: white;
+            padding: 12px;
+            z-index: 999;
         }
 
-        .right.eye {
-            right: 20%;
+        input, button {
+            margin: 8px;
         }
-
-        .pupil {
-            background: blue;
-            width: 50%;
-            height: 50%;
-            position: relative;
-            left: 25%;
-            transform-origin: bottom;
-        }
-
-        #mouth {
-            position: relative;
-            width: 60%;
-            left: 20%;
-            height: 25%;
-            border: 1vw solid transparent;
-            border-radius: 50%;
-            top: 50%;
-            border-bottom-color: black;
-        }
-
     </style>
 </head>
 
 <body>
-    <main class="wideMargin">
 
-        <!-- Your 1st Heading -->
-        <h1>About Me</h1>
+    <!-- Accessibility: Skip to main content -->
+    <a class="skip-main" href="#main">
+        Skip to main content
+    </a>
 
-        <div id="tags">
+    <header>
+        <h1>Welcome to my website!</h1>
+        <p class="center"><em>Made in Web Development</em></p>
+        <p class="center">
+            My name is <strong>Sofia Abdiwahab</strong>
+        </p>
+    </header>
 
-            <p>
-                This is my first webpage! I was able to code all the HTML and CSS in order to make it.
-                Watch out world of web design here I come!
-            </p>
+    <main id="main" tabindex="-1">
 
-            <h2>Heading Examples</h2>
-
-            <h1>Welcome to My Website!</h1>
-            <h2>My Interests</h2>
-            <h3>My Favorite Things</h3>
-
-            <h2>Examples of "Other" HTML elements</h2>
-
-            <!-- 8 Examples of Other HTML Elements -->
-
-            <p>Welcome to my website!</p>
-
-            <p><del>Old information</del></p>
-
-            <p><ins>New information</ins></p>
-
-            <p>Water is H<sub>2</sub>O.</p>
-
-            <p>My favorite number is 10<sup>th</sup>.</p>
-
-            <small>Thanks for visiting my website!</small>
-
-            <progress value="22" max="100"></progress>
-
-            <hr>
-
-            <p><abbr title="World Health Organization">WHO</abbr></p>
-
-        </div>
-
-        <!-- Part 1: Banner -->
-        <div id="banner">
-            <h2>Welcome to My Website!</h2>
-            <p>This is my awesome web development page.</p>
-        </div>
-
-        <!-- Part 2: Smiley Face -->
-        <div id="face">
-
-            <div class="left eye">
-                <div class="pupil">
-                </div>
-            </div>
-
-            <div class="right eye">
-                <div class="pupil">
-                </div>
-            </div>
-
-            <div id="mouth">
-            </div>
-
-        </div>
-
-        <!-- Part 3: Specific Container -->
-        <section>
-            <h2>About My Website</h2>
+        <section aria-labelledby="about-heading">
+            <h2 id="about-heading">About Me</h2>
 
             <p>
-                Welcome to my website! I am learning how to use HTML
-                and CSS to create and design webpages. I am learning
-                how to organize information and make my website look
-                better using different elements.
+                This is my website! I created it using HTML and CSS
+                in my Web Development class.
             </p>
+        </section>
+
+        <section aria-labelledby="artists-heading">
+            <h2 id="artists-heading">My Favorite Artists</h2>
+
+            <table>
+                <caption>My favorite singers and their information</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">No.</th>
+                        <th scope="col">Full Name</th>
+                        <th scope="col">Position</th>
+                        <th scope="col">Salary</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>PartyNextDoor</td>
+                        <td>Singer/Rapper and Songwriter</td>
+                        <td>$70 Million</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>A Boogie Wit Da Hoodie</td>
+                        <td>Singer/Rapper</td>
+                        <td>$5 Million</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Bryson Tiller</td>
+                        <td>Singer/Rapper</td>
+                        <td>$4 Million</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section aria-labelledby="lists-heading">
+            <h2 id="lists-heading">My Favorite Animals</h2>
+
+            <h3>Unordered List</h3>
+            <ul>
+                <li>Cheetah</li>
+                <li>Shark</li>
+                <li>Bird</li>
+                <li>Blue Whale</li>
+            </ul>
+
+            <h3>Ordered List</h3>
+            <ol>
+                <li>Cheetah</li>
+                <li>Shark</li>
+                <li>Bird</li>
+                <li>Blue Whale</li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="hobbies-heading">
+            <h2 id="hobbies-heading">My Favorite Things</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input id="name" type="text" name="name">
+
+                <fieldset>
+                    <legend>Favorite color:</legend>
+
+                    <input id="blue" type="radio" name="color" value="blue">
+                    <label for="blue">Blue</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Favorite hobbies:</legend>
+
+                    <input id="reading" type="checkbox" name="hobby" value="reading">
+                    <label for="reading">Reading</label>
+
+                    <input id="drawing" type="checkbox" name="hobby" value="drawing">
+                    <label for="drawing">Drawing</label>
+                </fieldset>
+
+                <button type="button">Click Me</button>
+                <button type="submit">Submit</button>
+            </form>
         </section>
 
     </main>
 
     <footer>
-        <p>
-            <center>
-                Webpage made by Sofia
-            </center>
+        <p class="center">
+            Webpage made by Sofia Abdiwahab.
         </p>
     </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Favorite Songs</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Favorite Songs</h1>
+
+    <h2>Music I Like Listening To</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Song Name</th>
+                <th>Artist</th>
+                <th>Album</th>
+                <th>Picture</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            <tr>
+                <td>1</td>
+                <td>Come and See Me</td>
+                <td>PARTYNEXTDOOR</td>
+                <td>PARTYNEXTDOOR 3</td>
+                <td>
+                    <img src="images/pnd.jpg"
+                    alt="PARTYNEXTDOOR album cover">
+                </td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Recognize</td>
+                <td>PARTYNEXTDOOR</td>
+                <td>PARTYNEXTDOOR TWO</td>
+                <td>
+                    <img src="images/recognize.jpg"
+                    alt="PARTYNEXTDOOR TWO album cover">
+                </td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Drowning</td>
+                <td>A Boogie Wit Da Hoodie</td>
+                <td>The Bigger Artist</td>
+                <td>
+                    <img src="images/drowning.jpg"
+                    alt="The Bigger Artist album cover">
+                </td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Look Back at It</td>
+                <td>A Boogie Wit Da Hoodie</td>
+                <td>Hoodie SZN</td>
+                <td>
+                    <img src="images/hoodie.jpg"
+                    alt="Hoodie SZN album cover">
+                </td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Exchange</td>
+                <td>Bryson Tiller</td>
+                <td>T R A P S O U L</td>
+                <td>
+                    <img src="PASTE_DIRECT_IMAGE_URL_HERE"
+                    alt="Bryson Tiller T R A P S O U L album cover">
+                </td>
+            </tr>
+
+        </tbody>
+    </table>
 
 </body>
 </html>
