@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 5.0
+    Name:
+    Date Completed:
+-->
+
+<head>
+    <title>Arean Breakout</title>
+
+    <!-- Homepage meta data -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="Arena Breakout" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom styles for this template -->
+    <style type="text/css">
+        footer {
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        .demo-content {
+            padding: 15px;
+            font-size: 18px;
+            background: #dbdfe5;
+            margin-bottom: 15px;
+        }
+        
+        .demo-content.bg-alt {
+            background: #abb1b8;
+        }
+        .hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+    </style>
+
+    <body>
+        <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
+
+        <!---------------------------------- Begin the nav-bar ----------------------------------->
+        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                    <ul class="navbar-nav me-auto">
+                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+                        <li class="nav-item">
+                            <a href="#" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                              Link
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                        </li>
+                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+                    </ul>
+                    <form class="d-flex">
+                        <button class="btn btn-primary" type="button">Login</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+        <!---------------------------------- End the nav-bar ------------------------------------->
+        <!---------Jumbotron---------------------------------------------->
+        <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
+            <h4> Arena Breakout</h4>
+            <p class="lead"> My favorite video game is Arena Breakout. It is a first-person shooter game that is set in a post-apocalyptic world. The game is set in a city that has been destroyed by a nuclear war. The player takes on the role of a survivor who must navigate the city and fight off the various factions that are vying for control of the city. The game features a variety of weapons and equipment that the player can use to survive. The game also features a variety of missions that the player can complete to earn rewards. Overall, Arena Breakout is a fun and exciting game that is sure to keep players entertained for hours on end.</p>
+        </header>
+
+        <main>
+            <div id="main" class="hidden" tabindex="-1"></div>
+
+                <!---------Flexible Layouts--------->
+                <div class="row">
+                    <div class="col-md-4 col-lg-3">
+                        <div class="demo-content">This game is about shooting and finding some treasures</div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="demo-content bg-alt">This is the page introduce Arena Breakout. <a href="https://www.google.com/search?q=arena+breakout&safe=active&ssui=on" target="_blank">Learn more</a></div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <div class="demo-content">this video shows what is arena breakout looks like    <a href="https://www.youtube.com/watch?v=arena_breakout" target="_blank">Watch Video</a></div>  
+                </div>
+            </div>
+
+            <!---------Table-Striped------------------------------------------->
+            <div class="container mt-3" name="table-striped">
+            </div>
+
+            <!---------List-Group---------------------------------------------->
+            <div class="container mt-3" name="list-group">
+            </div>
+
+            <!---------Form Button--------------------------------------------->
+            <div class="container mt-3 vstack" name="form-button">
+            </div>
+        </main>
+
+        <!---------------------------------- Begin the footer ------------------------------------->
+        <footer>
+            <span class="title">Example of a Footer Title</span>
+            <div class="container py-4" id="footerTable">
+                <ul class="list-unstyled d-flex justify-content-center">
+                    <li class="mx-3">
+                        <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
+                    </li>
+                    <li class="mx-3">
+                        <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
+                    </li>
+                    <li class="mx-3">
+                        <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
+                    </li>
+                    <li class="mx-3">
+                        <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
+                    </li>
+                    <li class="mx-3">
+                        <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+        <!---------------------------------- End the footer --------------------------------------->
+    </body>
+
+</html>

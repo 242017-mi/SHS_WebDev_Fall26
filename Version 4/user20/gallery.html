@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Flip Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+  <div id="gallery">
+
+    <!-- Container 1 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Blue_Marble_%28remastered%29.jpg" alt="Earth">
+          <p class="caption">Planet 1</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Earth" target="_blank">
+            <h1>Earth</h1>
+          </a>
+          <p class="description">Earth is the third planet from the Sun and the only astronomical object known to harbor life, with over 70% of its surface covered by water.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container 2 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png" alt="Mars">
+          <p class="caption">Planet 2</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Mars" target="_blank">
+            <h1>Mars</h1>
+          </a>
+          <p class="description">Mars is the fourth planet from the Sun, often called the "Red Planet" due to iron oxide on its surface. It is home to Olympus Mons, the largest volcano in the solar system.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container 3 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn">
+          <p class="caption">Planet 3</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Saturn" target="_blank">
+            <h1>Saturn</h1>
+          </a>
+          <p class="description">Saturn is the sixth planet from the Sun and the second-largest in the Solar System, famous for its prominent ring system composed mostly of ice particles.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container 4 (Newly Added!) -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png" alt="Jupiter">
+          <p class="caption">Planet 4</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Jupiter" target="_blank">
+            <h1>Jupiter</h1>
+          </a>
+          <p class="description">Jupiter is the fifth planet from the Sun and the largest in our Solar System. It is a gas giant well known for its Great Red Spot, a giant storm.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
+2. gallery.css
+Create/open gallery.css and paste this complete stylesheet in:
+
+CSS
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+#gallery {
+  font-family: "Orbitron", sans-serif;
+  line-height: 1.5em;
+  text-align: center;
+}
+
+.container {
+  display: inline-block;
+  margin: 3%;
+  perspective: 1000px;
+}
+
+.flipper {
+  position: relative;
+  /* Changed timing from 0.6s to 0.8s for a smoother flip */
+  transition: 0.8s;
+  transform-style: preserve-3d;
+}
+
+.front, .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 320px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  backface-visibility: hidden;
+  background-color: white;
+}
+
+.front {
+  z-index: 2;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.container, .front, .back {
+  width: 250px;
+  height: 320px;
+}
+
+/* Hover effect: rotates 180 degrees on the Y-axis */
+.container:hover .flipper {
+  transform: rotateY(180deg);
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0066cc;
+}
+
+.caption, .back h1 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.5em;
+  padding: 10px 10px 0 10px;
+  margin: 0;
+  text-align: center;
+}
+
+p.caption {
+  position: absolute;
+  bottom: 1vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.description {
+  font-family: Arial, sans-serif;
+  font-size: 0.9em;
+  padding: 10px 20px 20px 20px;
+  text-align: left;
+}

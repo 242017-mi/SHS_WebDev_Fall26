@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 4.0
+        Name: Aidan Eagen
+        Date Completed: 12/4/2026
+-->
+
+<head>
+    <title>My Work as a Web Developer</title>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SHS WebDev Version 4.0 - Portfolio">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/gallery.css">
+    <link rel="stylesheet" href="CSS/rainbow.css">
+
+
+    <style>
+        footer {
+            font-size: 12px;
+            text-align: center;
+        }
+
+        #rainbow {
+            width: 100%;
+        }
+
+        #knowledge > * {
+            border: 3px red solid;
+        }
+
+        p + * {
+            background-color: #FFFF00;
+        }
+
+        #knowledge li::marker {
+            color: red;
+        }
+
+        #knowledge ul li::marker {
+            content: "🌈 ";
+        }
+
+        #rainbow td:hover {
+            background-color: black;
+        }
+
+        a:hover {
+            color: red;
+        }
+
+        a:active {
+            color: orange;
+        }
+
+        input:focus {
+            background-color: lightyellow;
+        }
+
+        li:first-child {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="display.html" class="nav-link">Display</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mailto:sample@gmail.com" class="nav-link disabled">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid mt-3">
+
+        <h1 class="text-left my-3 title">Check out my work!</h1>
+
+        <h3 id="topHeading">I'm a Web Developer</h3>
+
+        <div id="knowledge">
+            <li>CSS
+                <ul>
+                    <li>Classes</li>
+                    <li>Selectors</li>
+                    <li>ID's</li>
+                </ul>
+            </li>
+
+            <li>HTML
+                <ul>
+                    <li>Tables</li>
+                    <li>DIV's</li>
+                    <li>Nav Bar</li>
+                </ul>
+            </li>
+        </div>
+
+        <p>
+            These are the things I know in the
+            <strong>WEB DEVELOPMENT</strong> <u>world</u>.
+        </p>
+
+        <p>
+            I will use my knowledge to create an amazing website for you and your needs.
+        </p>
+
+        <!-- Rainbow Table -->
+        <div>
+            <table id="rainbow">
+                <tr>
+                    <td class="background-red"></td>
+                    <td class="background-orange"></td>
+                    <td class="background-yellow"></td>
+                    <td class="background-green"></td>
+                    <td class="background-blue"></td>
+                    <td class="background-indigo"></td>
+                    <td class="background-violet"></td>
+                </tr>
+            </table>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <span class="title d-block">Example of a Footer Title</span>
+
+        <div class="container py-1" id="footerTable">
+            <ul class="list-unstyled d-flex justify-content-center">
+                <li class="mx-3">
+                    <i class="fa-brands fa-facebook fa-3x"></i>
+                </li>
+                <li class="mx-3">
+                    <i class="fa-brands fa-x-twitter fa-3x"></i>
+                </li>
+                <li class="mx-3">
+                    <i class="fa-brands fa-instagram fa-3x"></i>
+                </li>
+                <li class="mx-3">
+                    <i class="fa-brands fa-github fa-3x"></i>
+                </li>
+                <li class="mx-3">
+                    <i class="fa-brands fa-tiktok fa-3x"></i>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>
